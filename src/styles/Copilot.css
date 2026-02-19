@@ -1,0 +1,146 @@
+.copilot-page{
+  display:flex;
+  gap:24px;
+}
+
+/* LEFT */
+.copilot-chat{
+  flex:1;
+  background:white;
+  border-radius:16px;
+  border:1px solid #eee;
+  display:flex;
+  flex-direction:column;
+  height:78vh;
+}
+
+.copilot-header{
+  display:flex;
+  gap:12px;
+  padding:18px;
+  border-bottom:1px solid #eee;
+}
+
+.copilot-header span{
+  font-size:13px;
+  color:#888;
+}
+
+.chat-area{
+  flex:1;
+  overflow:auto;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.msg{
+  max-width:70%;
+  padding:12px 14px;
+  border-radius:12px;
+  font-size:14px;
+}
+
+.msg.user{
+  background:#5b5df6;
+  color:white;
+  align-self:flex-end;
+}
+
+.msg.ai{
+  background:#f2f3ff;
+}
+
+.empty{
+  text-align:center;
+  color:#999;
+  margin-top:80px;
+}
+
+.suggestions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  padding:12px 18px;
+}
+
+.suggestions button{
+  border:none;
+  background:#f3f4ff;
+  padding:8px 12px;
+  border-radius:22px;
+  cursor:pointer;
+  font-size:13px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  transition:0.2s;
+}
+
+.suggestions button:hover{
+  background:#5b5df6;
+  color:white;
+  transform:translateY(-1px);
+}
+
+
+.input-area{
+  display:flex;
+  padding:14px;
+  gap:10px;
+  border-top:1px solid #eee;
+  background:#fafafa;
+}
+
+.input-area input{
+  flex:1;
+  padding:14px 16px;
+  border-radius:12px;
+  border:1px solid #e6e6e6;
+  font-size:14px;
+  background:white;
+  transition:0.2s;
+}
+
+.input-area input:focus{
+  outline:none;
+  border-color:#5b5df6;
+  box-shadow:0 0 0 3px rgba(91,93,246,0.12);
+}
+
+.input-area button{
+  width:46px;
+  height:46px;
+  border:none;
+  background:#5b5df6;
+  color:white;
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.input-area button:hover{
+  transform:scale(1.05);
+}
+
+
+/* RIGHT */
+.copilot-side{
+  width:260px;
+  background:white;
+  border-radius:16px;
+  border:1px solid #eee;
+  padding:18px;
+}
+
+.snap-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 0;
+  border-bottom:1px solid #eee;
+  font-size:14px;
+  color:#666;
+}
+

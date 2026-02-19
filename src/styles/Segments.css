@@ -1,0 +1,91 @@
+.segments-tabs {
+  display: flex;
+  gap: 10px;
+  background: #f4f5f8;
+  padding: 6px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.tab.active {
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.segment-banner {
+  background: #eef0ff;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.segment-table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.segment-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.segment-table th,
+.segment-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+/* headings */
+.segments-page h1 {
+  color: #111827;
+}
+
+/* description text */
+.sub-text {
+  color: #6b7280;
+}
+
+/* table text */
+.segment-table td {
+  color: #4b5563;
+}
+
+/* banner text */
+.segment-banner p {
+  color: #6b7280;
+}
+
+/* table header */
+.segment-table th {
+  color: #9ca3af;
+  font-weight: 500;
+}
+.tab {
+  transition: all 0.25s ease;
+  color: #6b7280;
+}
+
+.tab:hover {
+  background: #f3f4f6;
+  color: #4f46e5;
+}
+
+.tab.active {
+  background: white;
+  color: #4f46e5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
